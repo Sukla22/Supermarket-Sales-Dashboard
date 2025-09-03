@@ -41,9 +41,9 @@ Hover over visuals for tooltips with detailed values
 ---
 
 ## 🛠️ Tools & Technologies
-**SQL (MySQL + DBeaver)** → Data preparation and exploration
-**Power BI Desktop** → Dashboard creation and visualization
-**CSV Dataset** → Transactional sales data
+- **SQL (MySQL + DBeaver)** → Data preparation and exploration
+- **Power BI Desktop** → Dashboard creation and visualization
+- **CSV Dataset** → Transactional sales data
 
 ---
 
